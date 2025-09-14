@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<meta name="author" content="Sarah-Jane Crowson & ChatGPT (OpenAI)">
+<title>Library Zodiac — Prototype</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<main class="container">
+  <header>
+    <h1>Library Zodiac</h1>
+    <p class="tagline">What steeps in paper echoes code. Choose your blend and drink your sign.</p>
+  </header>
+
+  <section id="step1" class="step">
+    <h2>Choose what you do in the library</h2>
+    <div class="choices" id="verbs">
+      <button data-verb="Read">Read</button>
+      <button data-verb="Talk">Talk</button>
+      <button data-verb="Make">Make</button>
+      <button data-verb="Dream">Dream</button>
+    </div>
+  </section>
+
+  <section id="step2" class="step hidden">
+    <h2 id="prompt1">First prompt</h2>
+    <div class="choices" id="promptChoices"></div>
+  </section>
+
+  <section id="step3" class="step hidden">
+    <h2 id="prompt2">Second prompt</h2>
+    <div class="choices" id="promptChoices2"></div>
+  </section>
+
+  <section id="result" class="step hidden">
+    <h2 id="constellationName"></h2>
+    <h3 id="zodiacName"></h3>
+    <p id="reflection"></p>
+    <p class="epigraph">stars / in the night-cold grass</p>
+    <button id="restart">Try again</button>
+  </section>
+
+  <footer>
+    <p class="credit">Co-created by Sarah-Jane Crowson & ChatGPT (OpenAI). Dialogic ideation, semiotic analysis and exploration of metaphor by both; initial logic by Crowson; coding and structure by ChatGPT.</p>
+  </footer>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
